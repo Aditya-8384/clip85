@@ -1,0 +1,9 @@
+{
+  "appId": "com.clipforge.app",
+  "appName": "ClipForge",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
